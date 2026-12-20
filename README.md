@@ -1,2 +1,0 @@
-# BaguaCrypt
-BaguaCrypt Android Project
